@@ -1,0 +1,2 @@
+:root{--bg:#fff;--fg:#111} .dark{--bg:#121212;--fg:#eee} body{margin:0;font-family:Arial} .app{background:var(--bg);color:var(--fg);min-height:100vh;padding:12px}
+.button{padding:8px 12px;border-radius:6px;border:none}

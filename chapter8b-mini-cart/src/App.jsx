@@ -1,0 +1,1 @@
+import React from 'react'; import ProductList from './pages/ProductList'; import CartIcon from './pages/CartIcon'; export default function App(){ return (<div style={{padding:16}}><h1>Mini Cart (Ch8b)</h1><div style={{display:'flex',justifyContent:'space-between'}}><ProductList/><CartIcon/></div></div>) }

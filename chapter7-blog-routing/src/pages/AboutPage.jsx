@@ -1,0 +1,1 @@
+export default function AboutPage(){ return (<div className='card'><h1>Giới thiệu</h1><p>Trang tĩnh.</p></div>) }
